@@ -22,6 +22,9 @@ These tutorials are provided as text (Markdown, pdf) or video.
 ## Exoplanets
 
 * [Exploring Exoplanets](https://github.com/epn-vespa/tutorials/blob/master/exoplanets/README.md)
+* [Plotting exoplanets with TOPCAT and Aladin -- simple plots](http://voparis-srv.obspm.fr/vo/planeto/tutorials/exoplanet/vo_description_basic.pdf)
+* [Plotting exoplanets with TOPCAT and Aladin -- advanced plots](http://voparis-srv.obspm.fr/vo/planeto/tutorials/exoplanet/vo_more_advanced.pdf)
+
 
 
 ## Magnetospheres
@@ -33,13 +36,13 @@ These tutorials are provided as text (Markdown, pdf) or video.
 * [Magnetospheric region identification with AMDA and TopCat](https://github.com/epn-vespa/tutorials/blob/master/magnetospheres/Magnetospheric-regions-automatic-identification-with-AMDA-and-TOPCAT/Magnetospheric%20regions%20automatic%20identification%20with%20AMDA%20and%20TOPCAT%20%20%23AMDA.md)
 * [Mars Global Surveyor plasma data compared with models](https://github.com/epn-vespa/tutorials/blob/master/magnetospheres/Mars-Global-Surveyor-plasma-data-compared-with-models/Mars-Global-Surveyor-plasma-data-compared-with-models.md)
 
-## Others
-
+## Spectroscopy
 * [CASSIS as a spectroscopy tool for VESPA](https://github.com/epn-vespa/tutorials/blob/master/misc/CASSIS_VESPA_tutorial.pdf)
-* [EPN-TAP services: Using TopCat as a client](https://github.com/epn-vespa/tutorials/blob/master/misc/EPN-TAP-services-Using-TopCat-as-a-client/EPN-TAP_services-Using_TopCat_as_a_client.md)
 * [Accessing spectral data](http://voparis-europlanet.obspm.fr/utilities/Tuto_Spectro_1_0.pdf)
-* [Plotting exoplanets with TOPCAT and Aladin -- simple plots](http://voparis-srv.obspm.fr/vo/planeto/tutorials/exoplanet/vo_description_basic.pdf)
-* [Plotting exoplanets with TOPCAT and Aladin -- advanced plots](http://voparis-srv.obspm.fr/vo/planeto/tutorials/exoplanet/vo_more_advanced.pdf)
+
+## Other
+
+* [EPN-TAP services: Using TopCat as a client](https://github.com/epn-vespa/tutorials/blob/master/misc/EPN-TAP-services-Using-TopCat-as-a-client/EPN-TAP_services-Using_TopCat_as_a_client.md)
 
  ## Video tutorials
 
