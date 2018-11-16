@@ -31,7 +31,7 @@ These tutorials are provided as text (Markdown, pdf) or video.
 
 * [APIS - Auroral Planetary Images and Spectra](https://github.com/epn-vespa/tutorials/blob/master/magnetospheres/APIS-Tutorial/APIS-Tutorial.md)
 * [Cassini Titan fly-by](https://github.com/epn-vespa/tutorials/wiki/cassini_titan_flyby.md)
-* [Connection of HELIO with AMDA and 3DView](https://github.com/epn-vespa/tutorials/blob/master/magnetospheres/Connection-between-HELIO-and-IMPEx-tools/Tutorial.md)
+* [Connection of Helio Tools, AMDA & 3DView: CME impact on Venus and Earth](https://github.com/epn-vespa/tutorials/blob/master/magnetospheres/Connection-between-HELIO-and-IMPEx-tools/Tutorial.md)
 * [ExPRES -- Modeling, Analysis and Simulations of the Emissions in the Radio range](https://github.com/epn-vespa/tutorials/blob/master/exoplanets/ExPRES-tutorial/ExPRES-Tutorial.md)
 * [Magnetospheric region identification with AMDA and TopCat](https://github.com/epn-vespa/tutorials/blob/master/magnetospheres/Magnetospheric-regions-automatic-identification-with-AMDA-and-TOPCAT/Magnetospheric%20regions%20automatic%20identification%20with%20AMDA%20and%20TOPCAT%20%20%23AMDA.md)
 * [Mars Global Surveyor plasma data compared with models](https://github.com/epn-vespa/tutorials/blob/master/magnetospheres/Mars-Global-Surveyor-plasma-data-compared-with-models/Mars-Global-Surveyor-plasma-data-compared-with-models.md)
