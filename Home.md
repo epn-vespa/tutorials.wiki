@@ -4,7 +4,7 @@ Welcome to the tutorials wiki!
   * EPN-TAP-services-Using-TopCat-as-a-client - new name **tba**
   * cassini-titan-flyby - new name **tba** . Moved to Magnetospheres
   * pythonic-access-tutorial - new name **tba**
-  * VESPA-Video-Tutorials ( repo with markdown links to videos - to be migrated/discontinued) - new name **tba**
+  * VESPA-Video-Tutorials ( repo with markdown links to videos - to be migrated/discontinued) - new name **tba** Moved to a new section Video Tutorials
 
 * sshade
   * **TBA**
