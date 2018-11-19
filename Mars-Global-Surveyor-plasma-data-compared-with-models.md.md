@@ -15,12 +15,12 @@ Correction of several typos and update of AMDA windows
 
 ## Authors
 
-R. Modolo 1), S. Hess 1), B. Cecconi 2), V. G&eacute;not 3), and the IMPEx team  
+R. Modolo 1), S. Hess 1), B. Cecconi 2), V. G&eacute;not 3), and the IMPEx 4) team  
 
 1)  LATMOS,Paris,France  
 2)  LESIA,Meudon,France  
 3)  IRAP-CDPP,Toulouse,France  
-[IMPEx team](http://impex-fp7.oeaw.ac.at)  
+4)  http://impex-fp7.oeaw.ac.at  
 
 ## Change Log
 
