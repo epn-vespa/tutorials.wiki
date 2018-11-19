@@ -3,6 +3,8 @@
 [Authors](#Authors)
 
 [Change Log](#Log)
+Updated 2018 November 19 by Michel Gangloff. 
+Correction of several typos and update of AMDA windows
 
 [Goals](#Goals)
 
