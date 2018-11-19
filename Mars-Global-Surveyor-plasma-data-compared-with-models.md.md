@@ -1,16 +1,9 @@
 ## Mars Global Surveyor plasma data compared with models
 
 [Authors](#Authors)
-
 [Change Log](#Log)
-
-Updated 2018 November 19 by Michel Gangloff. 
-Correction of several typos and update of AMDA windows
-
 [Goals](#Goals)
-
 [Steps](#Steps)
-
 [References](#References)
 
 ## Authors
@@ -29,6 +22,12 @@ Version : 1
 Name : [Keyuan Yin](https://github.com/megadiesel705)
 
 Note : First converted from [original site](http://typhon.obspm.fr/VESPA-tutorials/docs/Tuto-MGS-LATHYS.pdf)
+
+Version : 2
+
+Name : Michel Gangloff
+Updated 2018 November 19 
+Correction of several typos and update of AMDA windows
 
 ## Goals
 
