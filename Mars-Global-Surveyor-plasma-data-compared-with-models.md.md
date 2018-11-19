@@ -26,7 +26,9 @@ Note : First converted from [original site](http://typhon.obspm.fr/VESPA-tutoria
 Version : 2
 
 Name : Michel Gangloff
+
 Updated 2018 November 19 
+
 Correction of several typos and update of AMDA windows
 
 ## Goals
