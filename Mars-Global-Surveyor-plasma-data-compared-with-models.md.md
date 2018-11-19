@@ -75,7 +75,7 @@ Create a new parameter corresponding to the Total B field (MGS) Idem by drag and
 <img src="https://raw.githubusercontent.com/megadiesel705/tutorials/master/Mars-Global-Surveyor-plasma-data-compared-with-models/img/5_.png" width="500" alt="5">  
 
 Visualize your data with the *plotting data* function. Select each component of the MGS magnetic field (MSO) with some color code (bx : blue, by:green, bz : red, btot from *derived parameter* : orange) + MGS ephemeris (xyz_mso in *CYL* coordinate system)  
-For Time Selec1on : select *Time Table* and drag and drop the *Mars\_SW\_Region* from *My\_Time\_Table*  
+For Time Selection : select *Time Table* and drag and drop the *Mars\_SW\_Region* from *My\_Time\_Table*  
 
 <img src="https://raw.githubusercontent.com/megadiesel705/tutorials/master/Mars-Global-Surveyor-plasma-data-compared-with-models/img/6_.png" width="500" alt="6">  
 
