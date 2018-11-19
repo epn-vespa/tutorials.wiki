@@ -20,7 +20,7 @@ Welcome to the tutorials wiki!
   * Connection-between-HELIO-and-IMPEx-tools - new name **tba**
   * APIS-Tutorial - new name **tba**
   * IMPEx_FP7 - new name **tba**
-  * Magnetospheric-regions-automatic-identification-with-AMDA-and-TOPCAT - new name **tba**
+  * Magnetospheric-regions-automatic-identification-with-AMDA-and-TOPCAT - new name **tba** No more relevant . To be removed
   * Mars-Global-Surveyor-plasma-data-compared-with-models - new name **tba**
 
 * smallbodies - new name **tba**
