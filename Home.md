@@ -32,7 +32,7 @@ Welcome to the tutorials wiki!
 
 
 * exoplanets
-  * ExPRES-tutorial - new name **tba**
+  * ExPRES-tutorial - new name **tba** - Moved to Magnetospheres - Outdated and service not working
   * exoplanets - new name **tba**
 
 --- 
