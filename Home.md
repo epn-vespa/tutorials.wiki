@@ -19,11 +19,11 @@ Welcome to the tutorials wiki!
 * magnetospheres - new name **tba**
   * Connection-between-HELIO-and-IMPEx-tools - new name **tba**
   * APIS-Tutorial - new name **tba**
-  * IMPEx_FP7 - new name **tba** . To be removed
-  * Magnetospheric-regions-automatic-identification-with-AMDA-and-TOPCAT - new name **tba** No more relevant . To be removed
-  * Mars-Global-Surveyor-plasma-data-compared-with-models - new name **tba** Need updates in AMDA functions
+  * IMPEx_FP7 - new name **tba** . _To be removed_
+  * Magnetospheric-regions-automatic-identification-with-AMDA-and-TOPCAT - new name **tba** _No more relevant . To be removed_
+  * Mars-Global-Surveyor-plasma-data-compared-with-models - new name **tba** _Need updates in AMDA functions_
 
-* smallbodies - new name **tba**
+* smallbodies - new name **tba** _Nothing in this section_
 
 * atmospheres 
   * Atmospheric-profiles - new name **tba**
@@ -32,7 +32,7 @@ Welcome to the tutorials wiki!
 
 
 * exoplanets
-  * ExPRES-tutorial - new name **tba** - Moved to Magnetospheres - Outdated and service not working
+  * ExPRES-tutorial - new name **tba** - _Moved to Magnetospheres - Outdated and service not working_
   * exoplanets - new name **tba**
 
 --- 
@@ -40,4 +40,4 @@ plus:
 * template (in master branch)
 * workflow.md (in master branch)
 * README.md (in master branch)
-* README_for_producers (in master branch)
+* README_for_producers (in master branch) _To be removed_
