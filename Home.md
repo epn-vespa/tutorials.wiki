@@ -17,7 +17,7 @@ Welcome to the tutorials wiki!
   * vo_qgis_plugin_2 - new name **tba**
 
 * magnetospheres - new name **tba**
-  * Connection-between-HELIO-and-IMPEx-tools - new name **tba**
+  * Connection-between-HELIO-and-IMPEx-tools - new name **tba** _To be Updated_
   * APIS-Tutorial - new name **tba**
   * IMPEx_FP7 - new name **tba** . _To be removed_
   * Magnetospheric-regions-automatic-identification-with-AMDA-and-TOPCAT - new name **tba** _No more relevant . To be removed_
